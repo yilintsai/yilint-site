@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - research.qmd
+    - teaching.qmd
+    - cv.qmd
+  pre-render: python3 scripts/build_pubs.py
+  resources:
+    - robots.txt
+    - CNAME
+    - fonts/*
+
+website:
+  title: "Yi-Lin Tsai"
+  site-url: "https://yilint.com"
+  favicon: images/favicon.svg
+  description: "Yi-Lin Tsai is a Senior Lecturer in Marketing at the University of Melbourne. Research on advertising, consumer decision making, and causal inference."
+  open-graph:
+    locale: en_AU
+    site-name: "Yi-Lin Tsai"
+  twitter-card:
+    card-style: summary
+  image: images/yi-lin-tsai-og.jpg
+  navbar:
+    title: "Yi-Lin Tsai"
+    background: "#0d2240"
+    foreground: "#ffffff"
+    search: false
+    left:
+      - text: "Research"
+        href: research.qmd
+      - text: "Teaching"
+        href: teaching.qmd
+      - text: "CV"
+        href: cv.qmd
+  page-footer:
+    center: "© 2026 Yi-Lin Tsai · The University of Melbourne"
+
+format:
+  html:
+    theme: [cosmo, styles.css]
+    toc: false
+    canonical-url: true
+    lang: en-AU
+    link-external-newwindow: true
+    link-external-icon: false
+    include-in-header: _head.html
+    include-after-body: _email.html

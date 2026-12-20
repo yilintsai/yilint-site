@@ -1,0 +1,30 @@
+---
+title: "Research"
+description: "Publications, working papers, and research in progress by Yi-Lin Tsai on advertising, consumer decision making, and hospitality, health, and energy markets."
+---
+
+
+## Publications
+
+{{< include _generated/pubs_articles.md >}}
+
+## Under review
+
+{{< include _generated/pubs_review.md >}}
+
+## Working papers
+
+{{< include _generated/pubs_wp.md >}}
+
+## Research in progress
+
+- The moment the brand appears: Brand integrations and the viewing experience (with Carol (Shoucong) Xiong)
+- Consumers learning from advertising contents (with [Elisabeth Honka](https://www.anderson.ucla.edu/faculty-and-research/marketing/faculty/honka))
+- The politics of offline consumer search for single family homes (with Keith Chen, Julia Levine, and Ryne Rohla)
+- Modeling cross-device purchase journey on eCommerce platforms (with Yiyi Li and Yiping Song)
+
+## Press and supplementary materials
+
+- Tsai and Honka (2021), *Marketing Science*: [UCLA Anderson Review](https://www.anderson.ucla.edu/faculty-and-research/anderson-review/insurance-advertising-honka), May 2018
+- Tsai, Dev, and Chintagunta (2015), *Journal of Marketing Research*: [Chicago Booth Review](http://review.chicagobooth.edu/magazine/summer-2013/hotel-name-matters), 2013; [Hospitalitynet](https://www.hospitalitynet.org/opinion/4071251.html), Jul 2015; [UDaily](http://www1.udel.edu/udaily/2016/may/hotels-power-brand-names-050916.html), May 2016; [online appendix](https://drive.google.com/file/d/0B1wt-90t1rd2WjZvVXZUQUdhOEE/view?usp=sharing)
+- Tsai and Tsai (2018), *Energy Policy*: [Think Corner, Bureau of Economic Geology, UT Austin](http://www.beg.utexas.edu/energyecon/think-corner/2016), Sep 2016

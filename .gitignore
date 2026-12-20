@@ -1,0 +1,9 @@
+_site/
+.quarto/
+*.log
+.DS_Store
+
+/.quarto/
+**/*.quarto_ipynb
+PROJECT_LOG.md
+FINDINGS.md

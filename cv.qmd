@@ -1,0 +1,45 @@
+---
+title: "CV"
+description: "Curriculum vitae of Yi-Lin Tsai, Senior Lecturer in Marketing at the University of Melbourne: positions, education, grants, and awards."
+---
+
+
+A PDF version will be linked here once a current CV is available.
+
+## Academic positions
+
+<ul class="timeline">
+<li><span class="when">2024 – present</span><span>Senior Lecturer in Marketing, The University of Melbourne</span></li>
+<li><span class="when">2014 – 2022</span><span>Assistant Professor of Marketing, University of Delaware</span></li>
+<li><span class="when">2018 – 2019</span><span>Visiting Assistant Professor of Marketing, Tulane University</span></li>
+<li><span class="when">2017</span><span>Visiting Scholar, UCLA Anderson School of Management</span></li>
+<li><span class="when">2014</span><span>Visiting Scholar, Jindal School of Management, University of Texas at Dallas</span></li>
+</ul>
+
+## Industry experience
+
+<ul class="timeline">
+<li><span class="when">2022 – 2023</span><span>Senior Measurement Researcher, Reddit</span></li>
+<li><span class="when">2012 – 2014</span><span>Senior Manager of Data Analytics, AIG Property and Casualty, New York</span></li>
+<li><span class="when">2010 – 2012</span><span>Research Assistant, Kilts Center for Marketing, University of Chicago</span></li>
+</ul>
+
+## Grants and awards
+
+<ul class="timeline">
+<li><span class="when">2026</span><span>MSI-Adobe Initiative on Brand Equity and Financial Impact Grant (USD&nbsp;8,000), Marketing Science Institute. <em>From Experimental Signals to Long-Term Brand Lift: A Surrogate Index Approach via Unified Multi-Task Representation Learning</em> (with Ta-Wei Huang, National University of Singapore)</span></li>
+<li><span class="when">2024, 2025</span><span>Departmental Certificate of Excellence in Postgraduate Teaching, The University of Melbourne</span></li>
+<li><span class="when">2019</span><span>General University Research Grant (USD&nbsp;8,589), University of Delaware</span></li>
+<li><span class="when">2017</span><span>Marketing Science Institute Research Grant (USD&nbsp;10,000)</span></li>
+<li><span class="when">2015</span><span>Wharton Customer Analytics Initiative (WCAI) Grant</span></li>
+<li><span class="when">2015</span><span>General University Research Grant (USD&nbsp;6,000), University of Delaware</span></li>
+</ul>
+
+## Education
+
+<ul class="timeline">
+<li><span class="when">2013</span><span>Ph.D., Marketing, University of Chicago Booth School of Business</span></li>
+<li><span class="when">2004</span><span>M.A., Statistics, Columbia University</span></li>
+<li><span class="when">2002</span><span>M.B.A., National Taiwan University</span></li>
+<li><span class="when">2000</span><span>B.B.A., Business Administration, National Taiwan University</span></li>
+</ul>

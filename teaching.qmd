@@ -1,0 +1,24 @@
+---
+title: "Teaching"
+description: "Courses taught by Yi-Lin Tsai at the University of Melbourne, University of Delaware, and Tulane University, including Digital Marketing Analytics and Marketing Research."
+---
+
+
+## The University of Melbourne
+
+- [MKTG90044 Digital Marketing Analytics](https://handbook.unimelb.edu.au/2024/subjects/mktg90044) (postgraduate): Semester 1, 2024 and 2025
+- [MKTG90011 Marketing Research](https://handbook.unimelb.edu.au/2025/subjects/mktg90011/) (postgraduate): Semester 1, 2025
+- Departmental Certificate of Excellence in Postgraduate Teaching, 2024 and 2025
+
+## University of Delaware
+
+- BUAD302 Marketing Research (undergraduate): Spring 2015, Spring 2016, Fall 2016, Fall 2017, Spring 2018, Spring 2019, Spring 2020, Fall 2020, Fall 2021
+- BUAD476 Marketing Analytics (undergraduate): Spring 2022
+- BUAD881 Research Methods for Marketing Decisions (MBA): Fall 2017
+
+Students in these courses learn programming in R through [DataCamp](https://www.datacamp.com).
+
+## Tulane University
+
+- MKTG 4110 Research and Analytics (undergraduate): Fall 2018, Spring 2019
+- MKTG 4120 Advanced Marketing Strategy (undergraduate): Fall 2018

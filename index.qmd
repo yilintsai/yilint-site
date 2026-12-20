@@ -1,0 +1,53 @@
+---
+pagetitle: "Senior Lecturer in Marketing, University of Melbourne"
+description: "Yi-Lin Tsai, Senior Lecturer in Marketing at the University of Melbourne. Research on advertising, consumer decision making, and causal inference, with publications in the Journal of Marketing Research and Marketing Science."
+image: images/yi-lin-tsai-og.jpg
+---
+
+::: hero
+<img src="images/yi-lin-tsai.jpg" alt="Portrait of Yi-Lin Tsai" width="240" height="274" fetchpriority="high">
+
+::: {}
+# Yi-Lin Tsai {.unnumbered}
+
+<p class="role">Senior Lecturer in Marketing</p>
+<p class="org"><a href="https://fbe.unimelb.edu.au/our-people/staff/management-and-marketing/yi-lin-tsai">Department of Management and Marketing</a>, <a href="https://fbe.unimelb.edu.au/">The University of Melbourne</a></p>
+
+<p class="lede">I study how advertising and information shape consumer decisions, using quantitative methods and causal inference. Applications span financial services, hospitality, health, energy, and digital markets.</p>
+
+<p class="links"><a class="email" data-u="yilin.tsai" data-d="unimelb.edu.au">yilin.tsai [at] unimelb.edu.au</a> <a href="https://scholar.google.com/citations?user=D0J16DEAAAAJ">Google Scholar</a> <a href="https://orcid.org/0000-0001-6834-9004">ORCID</a> <a href="cv.html">CV</a></p>
+:::
+:::
+
+## Research themes
+
+- **Advertising and consumer decisions.** How informational and non-informational advertising content, and situational triggers such as sports viewing, shape choices in auto insurance and snack foods. Related work links advertising to IPO price revisions.
+- **Branding and competition in hospitality.** The value of rebranding for hotels, competition among chain-branded hotels, and the effect of sharing-economy lodging on traditional markets.
+- **Health and public policy.** Cost-risk analysis of treatments for macular degeneration and the link between physical activity, weight, and liver disease.
+- **Generative AI as a research tool.** When synthetic consumers can and cannot be used to pretest visual marketing.
+
+Member of the [BehavAI Lab](https://fbe.unimelb.edu.au/managementmarketing/research/behavAI) (formerly HEAL Lab).
+
+## Selected publications
+
+{{< include _generated/pubs_selected.md >}}
+
+[All publications and working papers →](research.qmd)
+
+## Experience
+
+<ul class="timeline">
+<li><span class="when">2024 – present</span><span><strong>Senior Lecturer in Marketing</strong>, The University of Melbourne</span></li>
+<li><span class="when">2022 – 2023</span><span><strong>Senior Measurement Researcher</strong>, Reddit</span></li>
+<li><span class="when">2014 – 2022</span><span><strong>Assistant Professor of Marketing</strong>, University of Delaware<br>Affiliated Faculty, Data Science Institute</span></li>
+<li><span class="when">2018 – 2019</span><span><strong>Visiting Assistant Professor of Marketing</strong>, Tulane University</span></li>
+</ul>
+
+## Education
+
+<ul class="timeline">
+<li><span class="when">2013</span><span><strong>Ph.D., Marketing</strong>, University of Chicago Booth School of Business</span></li>
+<li><span class="when">2004</span><span><strong>M.A., Statistics</strong>, Columbia University</span></li>
+<li><span class="when">2002</span><span><strong>M.B.A.</strong>, National Taiwan University</span></li>
+<li><span class="when">2000</span><span><strong>B.B.A., Business Administration</strong>, National Taiwan University</span></li>
+</ul>
