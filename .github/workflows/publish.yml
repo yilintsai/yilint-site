@@ -1,0 +1,37 @@
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.9.35
+
+      - name: Regenerate publication lists
+        run: python3 scripts/build_pubs.py
+
+      - name: Render and publish to gh-pages
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+          GITHUB_EMAIL: yilintsai@users.noreply.github.com
+          GITHUB_USERNAME: Yi-Lin Tsai
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
