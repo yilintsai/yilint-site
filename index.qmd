@@ -13,7 +13,7 @@ image: images/yi-lin-tsai-og.jpg
 <p class="role">Senior Lecturer in Marketing</p>
 <p class="org"><a href="https://fbe.unimelb.edu.au/our-people/staff/management-and-marketing/yi-lin-tsai">Department of Management and Marketing</a>, <a href="https://fbe.unimelb.edu.au/">The University of Melbourne</a></p>
 
-<p class="lede">I study how advertising and information shape consumer decisions, using quantitative methods and causal inference. Applications span financial services, hospitality, health, energy, and digital markets.</p>
+<p class="lede">I am a Senior Lecturer in Marketing at the University of Melbourne. My research asks how advertising and information change what consumers choose. Two examples: how advertising that informs differs in its effects from advertising that does not, in U.S. auto insurance, and what rebranding does for hotels. I use quantitative methods and causal inference. More recently I have been asking when synthetic consumers built with generative AI can stand in for real ones.</p>
 
 <p class="links"><a class="email" data-u="yilin.tsai" data-d="unimelb.edu.au">yilin.tsai [at] unimelb.edu.au</a> <a href="https://scholar.google.com/citations?user=D0J16DEAAAAJ">Google Scholar</a> <a href="https://orcid.org/0000-0001-6834-9004">ORCID</a> <a href="cv.html">CV</a></p>
 :::

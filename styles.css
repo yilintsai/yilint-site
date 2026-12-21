@@ -21,7 +21,7 @@ main.content a:not(.btn) { color: $navy2; text-decoration: none; border-bottom: 
 main.content a:not(.btn):hover { border-bottom-color: $amber; }
 
 /* navbar */
-.navbar { background: $navy !important; border: 0; }
+.navbar { background: $navy !important; border: 0; position: relative; z-index: 10; }
 .navbar-brand { color: #fff !important; font-weight: 700; }
 .navbar .nav-link { color: #c9d3e0 !important; font-weight: 500; }
 .navbar .nav-link:hover, .navbar .nav-link.active { color: $amber !important; }
@@ -37,7 +37,7 @@ h1.title::after { content: ""; display: block; width: 48px; height: 3px; backgro
 
 /* hero band (home page) */
 .hero { position: relative; left: 50%; margin-left: -50vw; width: 100vw; box-sizing: border-box;
-  margin-top: -3rem; margin-bottom: 2.5rem; padding: 3.2rem max(1.5rem, calc((100vw - 800px) / 2));
+  margin-top: -2rem; margin-bottom: 2.5rem; padding: 3.2rem max(1.5rem, calc((100vw - 800px) / 2));
   display: grid; grid-template-columns: 1fr 230px; gap: 3rem; align-items: center;
   background: linear-gradient(135deg, $navy 0%, $navy2 100%); color: #fff; }
 .hero > p:first-child { order: 2; margin: 0; }
@@ -68,4 +68,5 @@ h1.title::after { content: ""; display: block; width: 48px; height: 3px; backgro
 
 /* footer */
 .nav-footer { background: #f3f5f8; color: $mute; font-size: .9rem; border-top: 0; }
+#title-block-header:empty { display: none; }
 #title-block-header { margin-bottom: 1.8rem; }
