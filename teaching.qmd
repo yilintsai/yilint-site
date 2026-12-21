@@ -6,8 +6,8 @@ description: "Courses taught by Yi-Lin Tsai at the University of Melbourne, Univ
 
 ## The University of Melbourne
 
-- [MKTG90044 Digital Marketing Analytics](https://handbook.unimelb.edu.au/2024/subjects/mktg90044) (postgraduate): Semester 1, 2024 and 2025
-- [MKTG90011 Marketing Research](https://handbook.unimelb.edu.au/2025/subjects/mktg90011/) (postgraduate): Semester 1, 2025
+- [MKTG90044 Digital Marketing Analytics](https://handbook.unimelb.edu.au/2024/subjects/mktg90044) (postgraduate): Semester 1, 2024, 2025 and 2026; expected in 2027
+- [MKTG90011 Marketing Research](https://handbook.unimelb.edu.au/2025/subjects/mktg90011/) (postgraduate): Semester 1, 2025 and 2026; expected in 2027
 - Departmental Certificate of Excellence in Postgraduate Teaching, 2024 and 2025
 
 ## University of Delaware
