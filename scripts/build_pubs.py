@@ -46,5 +46,13 @@ for g, es in groups.items():
         sys.exit(r.stderr)
     html = r.stdout.replace('id="refs"', f'id="refs-{g}"').replace('id="ref-', f'id="{g}-ref-')
     html = html.replace("Tsai, Y.-L.", "<strong>Tsai, Y.-L.</strong>")  # bold the site owner's name
+    for e in es:  # optional bib field: simulator = {URL} appends "Online simulator: URL" to that entry
+        m = re.search(r'simulator\s*=\s*\{([^}]*)\}', e)
+        if m:
+            url = m.group(1).strip()
+            pat = re.compile(r'(<div id="%s-ref-%s"[^>]*>.*?)(</div>)' % (g, re.escape(key(e))), re.S)
+            html, n = pat.subn(lambda mo: mo.group(1) + f' Online simulator: <a href="{url}">{url}</a>' + mo.group(2), html, count=1)
+            if n != 1:
+                sys.exit(f"could not attach simulator link to {key(e)}")
     (OUT / f"pubs_{g}.md").write_text("```{=html}\n" + html + "\n```\n")
     print(f"built pubs_{g}.md ({len(es)} entries)")
